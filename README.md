@@ -75,6 +75,10 @@ unmatched FTA channels with the closest playlist names, and duplicate claims. Fi
 
 Only channels in the FTA list (plus `extra`) are published, and only if the playlist has a stream for them.
 
+`extra` also fills the guide's "More FTA" tab: free channels in the playlist that the ministry list does not name
+(Doordarshan, Sansad TV, regional and online channels). A `lang` that is not a known language becomes its own tab,
+numbered from 2000. Channels on TRAI's pay list (as of 31.08.2026) were left out; new playlist channels are not added by themselves.
+
 ## Building
 
 Needs JDK 17 and the Android SDK (`local.properties` with `sdk.dir`).
