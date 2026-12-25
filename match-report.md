@@ -1,0 +1,673 @@
+# Match report
+
+- FTA channels: 572
+- Exact: 241, alias: 6, override: 68, fuzzy: 52
+- Unmatched: 205, excluded: 0, duplicate claims: 7
+- Playlist channels: 774; published: 669 (385 with backup streams)
+
+Fix wrong or missing matches in `data/overrides.json` (`aliases`, `map`, `exclude`, `extra`).
+
+## Fuzzy matches: please review (52)
+
+- `ABN ANDHRA JYOTHI` -> `ABN Andhra Jyoti` (ABNAndhraJyoti.in), fuzzy score 0.93
+- `SHEMAROO MARATHIBANA` -> `Shemaroo Marathi Bana` (ShemarooMarathiBana.in), fuzzy score 1.00
+- `AMRITA` -> `Amrita TV` (AmritaTV.in), fuzzy score tv-suffix
+- `ARADANA` -> `Aradana TV` (AradanaTV.in), fuzzy score tv-suffix
+- `TV9 Telgu (earlier TV 9)` -> `TV9 Telugu` (TV9Telugu.in), fuzzy score 0.89
+- `Aadinath (Earlier AHSAS, Daati Ahsas)` -> `Aadinath TV` (AadinathTV.in), fuzzy score tv-suffix
+- `Shekinah (earlier known as CHANNEL 2)` -> `Shekinah TV` (ShekinahTV.in), fuzzy score tv-suffix
+- `CHARDIKALA TIME TV` -> `Chardikla Time TV` (ChardiklaTimeTV.in), fuzzy score 0.94
+- `News World` -> `NewsX World` (NewsXWorld.in), fuzzy score 0.90
+- `AASEERVATHAM` -> `Aaseervatham TV` (AaseervathamTV.in), fuzzy score tv-suffix
+- `Dangal (earlier ENTER 10 MOVIES)` -> `Dangal TV` (DangalTV.in), fuzzy score tv-suffix
+- `Dangal HD` -> `Dangal TV` (DangalTV.in), fuzzy score tv-suffix
+- `Enter 10 Bangla` -> `Enterr 10 Bangla` (Enterr10Bangla.in), fuzzy score 0.93
+- `PTC CHAK DE` -> `PTC Chakde` (PTCChakde.in), fuzzy score 1.00
+- `Peace of Mind` -> `Peace of Mind TV` (PeaceofMindTV.in), fuzzy score tv-suffix
+- `SIRIKANNADA` -> `Siri Kannada` (SiriKannada.in), fuzzy score 1.00
+- `SHUBHSANDESH` -> `Shubhsandesh TV` (ShubhsandeshTV.in), fuzzy score tv-suffix
+- `JKL 24X7 NEWS (Earlier known as Public First - Voice of Public, AWAKENING, PRERNA)` -> `JK 24x7 News` (JK24x7News.in), fuzzy score 0.91
+- `V TV News (earlier V TV)` -> `VTV News` (VTVNews.in), fuzzy score 1.00
+- `HARE KRSNA` -> `Hare Krsna TV` (HareKrsnaTV.in), fuzzy score tv-suffix
+- `Sakshi` -> `Sakshi TV` (SakshiTV.in), fuzzy score tv-suffix
+- `REPORTER` -> `Reporter TV` (ReporterTV.in), fuzzy score tv-suffix
+- `India News Madhya Pradesh Chattisgarh` -> `India News Madhya Pradesh/Chhattisgarh` (IndiaNewsMadhyaPradeshChhattisgarh.in), fuzzy score 0.97
+- `Janam` -> `Janam TV` (JanamTV.in), fuzzy score tv-suffix
+- `KAUMUDY` -> `Kaumudy TV` (KaumudyTV.in), fuzzy score tv-suffix
+- `KHUSBOO BANGLA` -> `Khushboo Bangla` (KhushbooBangla.in), fuzzy score 0.93
+- `MEDIA ONE TV` -> `Media One` (MediaOne.in), fuzzy score tv-suffix
+- `KAIRALI` -> `Kairali TV` (KairaliTV.in), fuzzy score tv-suffix
+- `SIRIKANNADA ALL TIME (Earlier ALL TIME, NAAPTOL BANGLA, MGK STAR)` -> `Siri Kannada All Time` (SiriKannadaAllTime.in), fuzzy score 1.00
+- `PEPPERS` -> `Peppers TV` (PeppersTV.in), fuzzy score tv-suffix
+- `NKTV BANGLA` -> `NK TV Bangla` (NKTVBangla.in), fuzzy score 1.00
+- `PUTHIYATHAILAIMURAI` -> `Puthiya Thalaimurai` (PuthiyaThalaimurai.in), fuzzy score 0.95
+- `IN- SYNC` -> `Insync` (Insync.in), fuzzy score 1.00
+- `POLIMER` -> `Polimer TV` (PolimerTV.in), fuzzy score tv-suffix
+- `NORTH EAST LIVE (Earlier NEWS LIVE ODISHA)` -> `Northeast Live` (NortheastLive.in), fuzzy score 1.00
+- `BHAKTHI` -> `Bhakthi TV` (BhakthiTV.in), fuzzy score tv-suffix
+- `VISSA` -> `Vissa TV` (VissaTV.in), fuzzy score tv-suffix
+- `KOLKATTA TV` -> `Kolkata TV` (KolkataTV.in), fuzzy score 0.90
+- `SAFARI` -> `Safari TV` (SafariTV.in), fuzzy score tv-suffix
+- `Jan-Tantra TV (earlier A1 TEHELKA HIMACHAL-HARYANA (Earlier known as HINDUSTAN LIVE /NEWS 17)` -> `Jantantra TV` (JantantraTV.in), fuzzy score 1.00
+- `Bhaktisagar (Initially granted as Bhaktisagar2 then Hastey Raho then changed to iConcerts)` -> `Bhakti Sagar` (BhaktiSagar.in), fuzzy score 1.00
+- `Sanskar (Initially known as Sanskar then changed to Sanskar HD)` -> `Sanskar TV` (SanskarTV.in), fuzzy score tv-suffix
+- `Satsang (earlier SANSKAR SATSANG (EARLIER: SATSANG)` -> `Satsang TV` (SatsangTV.in), fuzzy score tv-suffix
+- `SATHIYAM` -> `Sathiyam TV` (SathiyamTV.in), fuzzy score tv-suffix
+- `DARSHANA` -> `Darshana TV` (DarshanaTV.in), fuzzy score tv-suffix
+- `TV 27 News` -> `TV27 News` (TV27News.in), fuzzy score 1.00
+- `TV 5 Kannada` -> `TV5 Kannada` (TV5Kannada.in), fuzzy score 1.00
+- `Shubh Cinema` -> `Shubh Cinema TV` (ShubhCinemaTV.in), fuzzy score tv-suffix
+- `FOOD FOOD TV` -> `Food Food` (FoodFood.in), fuzzy score tv-suffix
+- `ISHWAR BHAKTI (EARLIER SUKH SAGAR)` -> `Ishwar Bhakti TV` (IshwarBhaktiTV.in), fuzzy score tv-suffix
+- `VASANTH` -> `Vasanth TV` (VasanthTV.in), fuzzy score tv-suffix
+- `PROTIDIN TIME (EARLIER KHABAR 365 DIN, REPORTER HARYANA)` -> `Pratidin Time` (PratidinTime.in), fuzzy score 0.92
+
+## Matched through an alias: please review (6)
+
+- `NL TV (Earlier NEWS 11, DY-365 UP)` -> `News 11` (News11.in) via `NEWS 11`
+- `Pasand (earlier Mango)` -> `Mango` (Mango.in) via `Mango`
+- `Goldmines Bhojpuri (earlier Goldmines)` -> `Goldmines` (Goldmines.in) via `Goldmines`
+- `PITAARA MOVIES (Earlier PITAARA)` -> `Pitaara` (Pitaara.in) via `PITAARA`
+- `Sri Venkateswara Bhakti Channel-3 (SVBC-3, Kannada)` -> `SVBC 3` (SVBC3.in) via `SVBC-3`
+- `Sri Venkateswara Bhakti Channel-4 (SVBC-4, Hindi)` -> `SVBC 4` (SVBC4.in) via `SVBC-4`
+
+## Matched through overrides (68)
+
+- `Mantavya 24X7 (earlier BHASKAR NEWS, AP 9)` -> `Mantavya News` (MantavyaNews.in)
+- `PRAG (earlier NEWS BANGLA)` -> `Prag News` (PragNews.in)
+- `R. Kannada` -> `Republic Kannada` (RepublicKannada.in)
+- `R.Bangla` -> `Republic Bangla` (RepublicBangla.in)
+- `REPUBLIC TV BHARAT` -> `Republic Bharat` (RepublicBharat.in)
+- `News9` -> `News9Live` (News9Live.in)
+- `JAI HIND` -> `Jaihind TV` (JaihindTV.in)
+- `GUARANTEE NEWS 24x7` -> `Guarantee News` (GuaranteeNews.in)
+- `GANGAUR TELEVISION` -> `Gangaur TV` (GangaurTV.in)
+- `DHOOM MUSIC BANGLA` -> `Dhoom Music` (DhoomMusic.in)
+- `CALCUTTA NEWS (Earlier UTTAR BANGLA AKD & C BANGLA)` -> `AKD Calcutta News` (AKDCalcuttaNews.in)
+- `Malai Murasu Seithikal` -> `Malai Murasu TV` (MalaiMurasuTV.in)
+- `NKR TV` -> `NKR TV Kannada` (NKRTVKannada.in)
+- `BS TV` -> `BSTV` (BSTV.in)
+- `Sant Wani (earlier Zingaat, E AWAZ INDIA, AINDI, TULSI TV, VEDAS OM TV)))` -> `Santvani Channel` (SantvaniChannel.in)
+- `Nambikkai Television` -> `Nambikkai TV` (NambikkaiTV.in)
+- `SHUBHA VAARTHA` -> `Subhavaartha TV` (SubhavaarthaTV.in)
+- `HM TV` -> `HMTV` (HMTV.in)
+- `CVR News English` -> `CVR English` (CVREnglish.in)
+- `CVR Spiritual Om` -> `CVR OM Spiritual` (CVROMSpiritual.in)
+- `India News Punjab/ Himachal/ Jammu Kashmir (Earlier India News Punjab)` -> `India News Punjab/Himachal` (IndiaNewsPunjabHimachal.in)
+- `India News Uttar Pradesh-Uttarakhand` -> `India News Uttar Pradesh` (IndiaNewsUttarPradesh.in)
+- `TWENTY FOUR (Earlier JANAPRIYA)` -> `24 News` (24News.in)
+- `SRI SANKARA` -> `Sankara TV` (SankaraTV.in)
+- `Mnadu` -> `M Nadu TV` (MNaduTV.in)
+- `6TV Telangana` -> `6 TV Telugu` (6TVTelugu.in)
+- `Bharat 24 vision of New India (Earlier known as Lotus News, NATION NEWS)` -> `Bharat24` (Bharat24.in)
+- `MH ONE NEWS` -> `Mh 1 News` (Mh1News.in)
+- `WE` -> `Kairali We` (KairaliWe.in)
+- `THE Q (EARLIER MUBU TV, MT)` -> `Q TV` (QTV.in)
+- `MANORAMA NEWS CENTRAL` -> `Manorama News` (ManoramaNews.in)
+- `TUNES 6 MUSIC` -> `Tunes 6` (Tunes6.in)
+- `ND 24- Newsdaily24.in (Earlier Live Today-Tez Najar Sahi Khabar, SADHANA NEWS, SADHANA ARYAN NEWS, 24X7 BTV NEWS , Prabhatam LIFELINE)` -> `News Daily 24` (NewsDaily24.in)
+- `FTV.COM INDIA` -> `FashionTV` (FashionTV.in)
+- `Puthu Yugam (earlier KALAI SARAL)` -> `Puthuyugam TV` (PuthuyugamTV.in)
+- `News State Madhya Pradesh/Chhatttisgarh (Earlier National Today Jhalak)` -> `News State MP & CHG` (NewsStateMPCHG.in)
+- `NEWS STATE UTTARAKHAND/UTTAR PRADESH (Earlier UPASANA)` -> `News State UP & UK` (NewsStateUPUK.in)
+- `News 24 Madhya Pradesh-Chattishgarh(earlier JK 24*7, JK CHANNEL , AAPNO 24 (BIZ 24)` -> `News 24 MP & Chhattisgarh` (News24MPChhattisgarh.in)
+- `NEWS24 THINK FIRST` -> `News 24` (News24.in)
+- `OTV` -> `Odisha TV` (OdishaTV.in)
+- `News 1st Kannada` -> `News 1st` (News1st.in)
+- `ONKAR ONLY TRUTH` -> `Onkar News` (OnkarNews.in)
+- `HNN` -> `HNN 24x7` (HNN24x7.in)
+- `Pyramid Meditation Chanel` -> `PMC Telugu` (PMCTelugu.in)
+- `NTV` -> `NTV Telugu` (NTVTelugu.in)
+- `SANATAN TV` -> `Shree Sanatan TV` (ShreeSanatanTV.in)
+- `BALLE BALLE Non Stop Music (earlier Andy Haryana)` -> `Balle Balle` (BalleBalle.in)
+- `I NEWS` -> `INews` (INews.in)
+- `JINVANI` -> `Jinvani Channel` (JinvaniChannel.in)
+- `SHALOM TELEVISION` -> `Shalom` (Shalom.in)
+- `SHRADDHA MH ONE` -> `MH One Shraddha` (MHOneShraddha.in)
+- `Sadhna News Madhya Pradesh/ Chhatisgarh/ Rajasthan (earlier SADHNA NEWS BIHAR)` -> `Sadhna News Madhya Pradesh/Chhattisgarh` (SadhnaNewsMadhyaPradeshChhattisgarh.in)
+- `WPN World Punjabi (EARLIER Sadhna National,R.K.NEWS, KATYAYANI)` -> `World Punjabi TV` (WorldPunjabiTV.in)
+- `TV 5` -> `TV5 News` (TV5News.in)
+- `GSTV (Earier AASPAS TV)` -> `GS TV` (GSTV.in)
+- `News Tamil 24*7 Meiporul Kanbathu Arivu` -> `News Tamil 24x7` (NewsTamil24x7.in)
+- `Sri Venkateswara Bhakti channel (Earlier SRI VENKATESWARA)` -> `SVBC` (SVBC.in)
+- `Sudarshan` -> `Sudarshan News` (SudarshanNews.in)
+- `NEWS 7 (PRAMEYA NEWS)` -> `Prameya News7` (PrameyaNews7.in)
+- `Harvest TV 24x7 Christian Channel (earlier Shri Navgrah Channel, Harvest TV 24x7 Christian Channel (earlier Gnext)` -> `Harvest TV` (HarvestTV.in)
+- `TAMILAN TELEVISION` -> `Tamilan TV` (TamilanTV.in)
+- `1st India Rajasthan (earlier TRANSMEDIA NEWS)` -> `First India News` (FirstIndiaNews.in)
+- `Argus` -> `Argus News` (ArgusNews.in)
+- `Mathimugam Tholaikatchi (EARLIER NO.1 NEWS, VAARTHA)` -> `Madhimugam TV` (MadhimugamTV.in)
+- `POWER VISION` -> `Powervision TV` (PowervisionTV.in)
+- `Vertent Samachar Plus 24x7` -> `Samachar Plus 24x7` (SamacharPlus24x7.in)
+- `V6` -> `V6 News` (V6News.in)
+- `Lokshahi Marathi` -> `Lokshahi News` (LokshahiNews.in)
+
+## Duplicate claims (7)
+
+- `ABP NEWS HD (Earlier known as ABP Kannada)` duplicate of `ABP NEWS (earlier STAR NEWS)`: both map to ABPNews.in
+- `Dangal HD` duplicate of `Dangal (earlier ENTER 10 MOVIES)`: both map to DangalTV.in
+- `Studio One Plus` duplicate of `Studio One + (earlier ASHIRWAD Gold)`: both map to StudioOnePlus.in
+- `Goldmines Bhojpuri (earlier Goldmines)` duplicate of `Goldmines (Earlier Goldmines Movies)`: both map to Goldmines.in
+- `MAZHAVIL MANORAMA HD (Earlier MANORAMA NEWS SOUTH)` duplicate of `MAZHAVIL MANORAMA (MANORAMA VISION)`: both map to MazhavilManorama.in
+- `NDTV INDIA HD` duplicate of `NDTV INDIA`: both map to NDTVIndia.in
+- `SAI TV (Dharma)` duplicate of `Sai TV`: both map to SaiTV.in
+
+## Unmatched (205)
+
+- `9x` [News, Hindi]; maybe: `9X Jalwa` (9XJalwa.in), `9X Jhakaas` (9XJhakaas.in), `9X Tashan` (9XTashan.in)
+- `TV 24` [News, English/Punjabi/Hindi]
+- `SATYA` [Non-News, English/Marathi/Hindi]
+- `ABP Desam (earlier ABP Andhra)` [News, Hindi/Telugu]
+- `ABP Nadu` [News, Hindi/Tamil]
+- `ANB NEWS NATIONAL` [News, English/Hindi/Tamil/Assamese/Dogri/Konkani/Manipuri/Odia/Santhali/Telugu/Bengali/Kannada/Maithili/Punjabi/Sindhi/Urdu/Bodo/Gujarati/Kashmiri/Malayalam/Nepali/Sanskrit/Marathi/Bojpuri/Garhwali]; maybe: `ANB News` (ANBNews.in)
+- `ATE TV` [News, English/Malayalam]
+- `AL JAZEERA ENGLISH` [News, English]
+- `Ashirwad` [Non-News, English/Marathi/Hindi]
+- `SUPER TV (earlier CEE VANDANA/Adhyatm)` [Non-News, English/Hindi]
+- `Anaadi TV` [News, ]
+- `Popcorn Movies` [Non-News, English/Urdu/Hindi]
+- `B4U Hitz` [Non-News, English/Hindi]
+- `Dhamaka Movies B4U` [Non-News, Hindi/English]; maybe: `B4U Movies` (B4UMovies.in)
+- `CHUMBAK TV` [Non-News, English/Marathi/Hindi]
+- `Times Now City (earlier ROMEDY NOW HD)` [Non-News, English]; maybe: `Times Now` (TimesNow.in), `Times Now Navbharat` (TimesNowNavbharat.in)
+- `1 YES NEWS (EARLIER BIZZ NEWS)` [News, English/Tamil/Hindi]; maybe: `Mh 1 News` (Mh1News.in), `News 1 India` (News1India.in)
+- `JEHOVAH (Earlier known as 99 Entertainment Channel)` [Non-News, English/Hindi]
+- `BLOOMBERG TELEVISION ASIA-PACIFIC FEED` [News, English]
+- `NEWS TIME ASSAM` [News, ]
+- `NEWS TIME BANGLA` [News, ]; maybe: `News Live Bangla` (NewsLiveBangla.in)
+- `DW TV` [News, English/German]
+- `CAPTAIN NEWS` [News, English/Tamil]
+- `CAPTAIN TV` [News, English/Tamil]
+- `RAAPCHIK` [Non-News, English/Hindi/Bojpuri]
+- `ABC AUSTRALIA` [Non-News, English]
+- `EURO NEWS(Earlier TV5 Monde, Euro News)` [News, Arabic/English/German/Italian/Portuguese/Russian/Spanish/French]
+- `FRANCE 24` [News, French]
+- `NHK World Japan` [News, English]
+- `NHK World Premium` [Non-News, English]
+- `TV 5 MONDE` [News, French]
+- `IMAYAM TV` [News, Tamil/English]
+- `Kannada Naaptol (earlier known as NT4)` [Non-News, English/Hindi]
+- `Malayalam Naaptol (earlier known as NT3)` [Non-News, English/Hindi]
+- `Tamil Naaptol (earlier known as NT2)` [Non-News, English/Hindi]
+- `Telugu Naaptol (Earlier Known as NT9)` [Non-News, English/Hindi]
+- `WOW Cinema One (Earlier NT6)` [Non-News, English/Hindi]
+- `WOW CINEMA (Earlier TV PUNJABI)` [Non-News, ]
+- `SWARA SAGAR (Earlier LAKSHYYA ENTERTAINMENT, SUPER STAR-JOSH)` [Non-News, Kannada/Malayalam/Telugu/Tamil]
+- `SONY PAL` [Non-News, English/Hindi]
+- `SONY WAH` [Non-News, English/Hindi]
+- `INDIA 27` [News, ]
+- `NATION 27` [News, ]
+- `Utkrisht News Samachar Plus Rajasthan` [News, English/Hindi]
+- `Utkrisht News Samachar Plus Uttar Pradesh/Uttrakhand` [News, English/Hindi]; maybe: `India News Uttar Pradesh` (IndiaNewsUttarPradesh.in)
+- `CUISINE TV` [News, English]
+- `WIN TV` [News, Tamil]
+- `WIN TV - U.P.` [News, Hindi]
+- `DISHA NEWS CHANNEL (Earlier known as DHALIWAL TV)` [News, English/Punjabi/Hindi]
+- `DIVYA` [Non-News, English/Punjabi/Urdu/Hindi]; maybe: `Channel Divya` (ChannelDivya.in), `Divya Bhajan` (DivyaBhajan.in)
+- `Dangal Oriya` [Non-News, Odia]
+- `1st India News (Earlier Sanskriti TV, Zonet Zawlbuk ,EN TV)` [News, English/Hindi/Punjabi]; maybe: `India News` (IndiaNews.in), `News 1st` (News1st.in), `First India News` (FirstIndiaNews.in)
+- `BRIO TV` [Non-News, Tamil]
+- `ON TV` [Non-News, English/Hindi/Tamil/Assamese/Dogri/Konkani/Manipuri/Odia/Santhali/Telugu/Bengali/Kannada/Maithili/Punjabi/Sindhi/Urdu/Bodo/Gujarati/Kashmiri/Malayalam/Nepali/Sanskrit/Marathi/Bojpuri/Garhwali]
+- `MANGALAM (Earlier REPORTER 24X7, GN News, GNN NEWS)` [News, English/Hindi]
+- `WHISTLE TV (Earlier known as GN Bhakti GNN BHAKTI /GNN ENTERTAINMENT)` [Non-News, English/Hindi]
+- `DA News Plus(earlier Y TV, Voice 24 Tripura/Horizon News 24x7)` [News, English]; maybe: `9 Plus News` (9PlusNews.in), `Sadhna Plus News` (SadhnaPlusNews.in)
+- `IBC TAMIL` [Non-News, ]
+- `EPIC HD` [Non-News, Hindi/English]; maybe: `Epic Bharat` (EpicBharat.in), `Epic Bhojpuri` (EpicBhojpuri.in), `Epic Crimes` (EpicCrimes.in)
+- `Filamchi Bhojpuri (EARLIER Filamchi,Epic HD)` [Non-News, English/Hindi]
+- `LAMHE` [Non-News, Hindi/English]
+- `Nazara` [Non-News, Hindi/English]
+- `SHOWBOX` [Non-News, English/Hindi]
+- `Bharat Update` [News, English/Hindi]
+- `Free TV India News Gujarat (earlier Free TV)` [News, English/Hindi]; maybe: `News TV India` (NewsTVIndia.in), `India TV Speed News` (IndiaTVSpeedNews.in), `India News` (IndiaNews.in)
+- `Sadhna Gold` [Non-News, English/Hindi]; maybe: `Sadhna` (Sadhna.in)
+- `Colors Cineplex Bollywood (earlier Rishtey Bhojpuri,Rishtey Leheriya, BDM)` [Non-News, Hindi/English]; maybe: `Colors Cineplex` (ColorsCineplex.in)
+- `Colors Cineplex Superhits (earlier Rishtey Cineplex/MTV INDIES/ COLORS INTERNATIONAL/ V.18 MOVIES)` [Non-News, English/Hindi]; maybe: `Colors Cineplex` (ColorsCineplex.in)
+- `COLORS RISHTEY (EARLIER KNOWN RISHTEY before that MTV INDIA- INTERNATIONAL /EARLIER V.18 III)` [Non-News, English/Hindi]; maybe: `Colors Rishtey Americas` (ColorsRishteyAmericas.in), `Colors` (Colors.in)
+- `Sports18 2HD` [Non-News, Hindi/English]
+- `Sports18 Hindi HD` [Non-News, Hindi/English]
+- `STAR UTSAV` [Non-News, Bengali/Bojpuri/Gujarati/Kannada/Konkani/Maithili/Malayalam/Marathi/Nepali/Odia/Punjabi/Tamil/Telugu/Assamese/Hindi]
+- `Star Utsav Movies (EARLIER:Star Gold Family, STAR UTSAV MOVIES, STAR GOLD ROMANCE` [Non-News, Assamese/Bodo/Dogri/English/Gujarati/Hindi/Kannada/Kashmiri/Konkani/Maithili/Malayalam/Manipuri/Marathi/Nepali/Sanskrit/Santhali/Sindhi/Tamil/Urdu/Bengali/Telugu]; maybe: `Star Maa Movies HD` (StarMaaMovies.in)
+- `Unchi Udann(Earlier known as Sports 18 Hindi)` [Non-News, Hindi/English]
+- `TOP(EARLIER: OM BANGLA)` [Non-News, Bengali/English/Hindi]
+- `Tribe Plus` [Non-News, Hindi/English]
+- `TRIBE TV` [News, English/Hindi]
+- `ODISHA TIME (earlier KAMYAB TV)` [News, Odia]
+- `Kasthuri` [News, Kannada]
+- `Kasthuri Comedy` [Non-News, Kannada]
+- `Kasthuri Gold` [Non-News, Kannada]
+- `Kasthuri News 24` [News, Kannada]; maybe: `24 News` (24News.in), `News 24` (News24.in), `IN 24 News` (IN24News.in)
+- `Popular TV` [Non-News, English]
+- `DILLAGIII` [Non-News, Hindi]
+- `RUSSIA TODAY` [News, English]
+- `Ashwa Vega News 24x7` [News, ]; maybe: `JK 24x7 News` (JK24x7News.in), `News India 24x7` (NewsIndia24x7.in), `News Malayalam 24x7` (NewsMalayalam24x7.in)
+- `KARMA TV` [News, ]
+- `MANTRA TV` [Non-News, English/Hindi]
+- `AM News-Spandan Maharashtrache (Earlier known as LIVE TODAY)` [News, English/Hindi/Marathi]
+- `Living Foodz HD` [Non-News, English/Hindi]
+- `Love World` [Non-News, English/Hindi]
+- `MH 1` [Non-News, Hindi]; maybe: `Mh 1 Music` (Mh1Music.in), `Mh 1 News` (Mh1News.in), `Mh 1 Prime` (Mh1Prime.in)
+- `MK TELEVISION` [Non-News, Tamil]
+- `MK Tunes` [Non-News, ]
+- `Jivan TV (with the tagline- Ke Har Modpar)` [Non-News, English/Hindi]
+- `NEWS J (earlier News J2)` [News, Tamil]
+- `ENRICH TV` [Non-News, English]
+- `CNA (earlier CHANNEL NEWS ASIA INTERNATIONAL)` [News, English]
+- `EDU TV` [Non-News, Hindi/English]
+- `News 11 Bharat (Earlier known as News 30, NEWS GURU)` [News, English/Hindi]; maybe: `News 11` (News11.in), `Vande Bharat News` (VandeBharatNews.in)
+- `BFLIX` [Non-News, English/Hindi]
+- `Meenakshi TV` [Non-News, Tamil]
+- `Malar TV` [Non-News, English/Tamil]
+- `MANORAMA NEWS NORTH` [News, Malayalam]; maybe: `Manorama News` (ManoramaNews.in)
+- `MAZHAVIL MANORAMA INTERNATIONAL (earlier MANORAMA NEWS INTERNATIONAL)` [News, Malayalam]; maybe: `Mazhavil Manorama` (MazhavilManorama.in)
+- `MAHAVIRA TV CHANNEL- Jinvani Darshan (Earlier known as Boom Music)` [Non-News, English/Hindi/Punjabi]; maybe: `Jinvani Channel` (JinvaniChannel.in)
+- `True Sports(earlier MANGAL KALASH, Oye Music)` [Non-News, English/Hindi/Punjabi]
+- `NAXATRA NEWS JHARKHAND BIHAR (NAXTRA BARNALII)` [News, Bengali]; maybe: `Naxatra News Hindi` (NaxatraNewsHindi.in), `News18 Bihar Jharkhand` (News18BiharJharkhand.in), `Zee Bihar Jharkhand` (ZeeBiharJharkhand.in)
+- `NAXATRA TV` [News, Odia]
+- `NKTV PLUS` [News, Hindi/English/Assamese/Bengali]
+- `STUDIO N NEWS (Earlier STUDIO N)` [News, English/Hindi/Telugu]
+- `NC 360 BUSINESS` [News, ]
+- `NC 360 Hindi` [News, ]
+- `NC360` [News, ]
+- `Desh News` [News, English/Hindi]
+- `FIRSTPOST.` [News, English/Hindi]
+- `News18 Bharat (earlier NEWS18 PUNJAB)` [News, English/Hindi]
+- `NDTV Gujarati` [News, Gujarati]; maybe: `NDTV` (NDTV.in)
+- `News State Bihar/Jharkhand` [News, ]; maybe: `News18 Bihar Jharkhand` (News18BiharJharkhand.in), `Zee Bihar Jharkhand` (ZeeBiharJharkhand.in)
+- `ARIRANG KOREA` [News, English]
+- `Power of God TV` [Non-News, ]; maybe: `Power TV` (PowerTV.in)
+- `Paras Gold One (Earlier Dum TV Kannada, DANGAL KANNADA, JAI PARAS TV)` [Non-News, ]; maybe: `Paras Gold` (ParasGold.in)
+- `B News (earlier PRABHATAM NEWS MAHARASHTRA)` [News, English/Hindi]
+- `PRAJAA KANNADA TV (Earlier PRABHATAM NEWS RAJASTHAN)` [News, English/Hindi]; maybe: `NKR TV Kannada` (NKRTVKannada.in)
+- `Sadhna Bhakti (earlier RT & PRABHATAM NEWS)` [Non-News, English/Hindi]; maybe: `Sadhna` (Sadhna.in)
+- `Sanskriti 24X7` [Non-News, English/Hindi]
+- `KOLKATTA 24*7` [News, Bengali/English/Hindi]
+- `DHAMMAL GUJJUU` [Non-News, Gujarati]
+- `Seven (earlier SEVEN SISTERS RAINBOW)` [Non-News, ]
+- `SADHNA PRIME NEWS (EARLIER: POSITIVE HEALTH)` [News, English/Hindi]; maybe: `Prime News` (PrimeNews.in), `Sadhna Plus News` (SadhnaPlusNews.in)
+- `Aryan TV National (earlier SADHNA ORISSA)` [News, Hindi]
+- `AALAMI SAHARA` [News, Hindi]
+- `SAHARA FILMY` [Non-News, Hindi]
+- `SAHARA FIRANGI` [Non-News, Hindi]
+- `SAHARA ONE` [Non-News, English/Hindi]
+- `SAHARA SAMAY BIHAR` [News, Hindi]
+- `SAHARA SAMAY MP` [News, Hindi]
+- `SAHARA SAMAY MUMBAI` [News, Hindi]
+- `SAHARA SAMAY NCR` [News, Hindi]
+- `SAHARA SAMAY UP` [News, Hindi]
+- `SAMAY` [News, Hindi]
+- `BHARAT TODAY` [News, Telugu]
+- `India Daily 24x7` [News, English/Hindi]; maybe: `India Daily Live` (IndiaDailyLive.in), `News India 24x7` (NewsIndia24x7.in)
+- `News 360` [News, Telugu]
+- `CARE WORLD` [Non-News, Hindi]
+- `Shalini TV` [Non-News, ]
+- `AMV Network` [News, ]
+- `NB TV` [News, ]
+- `VIP News (Earlier known as Prabhatam HSB)` [News, English/Hindi]
+- `Shemaroo Bhakti` [Non-News, Hindi]
+- `Shemaroo Bollywood` [Non-News, Hindi]
+- `Shemaroo Classic` [Non-News, Hindi]
+- `Shemaroo Comedy` [Non-News, Hindi]
+- `AP 24x7 (earlier AP Times the News HQ, KHOJ INDIA)` [News, ]
+- `Bharatika TV` [News, English/Hindi]
+- `FW FASTWAY` [News, ]
+- `AKASH B` [News, Bengali]
+- `99 TV (earlier 99 Percent, CHANNEL NO.3)` [News, English/Hindi/Punjabi]
+- `ABZY COOL (earlier known as Skystar Bangla)` [Non-News, English/Hindi]
+- `ABZY DHAKAD (earlier known as Skystar Telugu)` [Non-News, English/Hindi]
+- `ABZY MOVIES (earlier known as Skystar Movies)` [Non-News, English/Hindi]
+- `MKN News (earlier MKN )` [News, Marathi/Hindi]
+- `Madhya Bharat News` [Non-News, English/Hindi]; maybe: `Vande Bharat News` (VandeBharatNews.in)
+- `VELICHAM PLUS (Earlier FAST 24*7)` [News, English/Hindi]
+- `A1 News` [News, English/Hindi]
+- `SUBHARTI` [Non-News, Hindi]
+- `A TO Z` [News, Hindi]
+- `A TO Z Documentary and Telefilms` [Non-News, Hindi]
+- `SUN BANGLA (Earlier GEMINI NEWS)` [News, English]
+- `SUN BANGLA HD` [Non-News, ]
+- `SUN MARATHI (Earlier UDAYA NEWS UDAYA VARTHEGALU)` [News, English]
+- `SUN MARATHI HD` [Non-News, ]
+- `SUN NEO` [Non-News, ]
+- `SUN NEO HD` [Non-News, ]
+- `MOVIEPLEX` [Non-News, ]
+- `Orange Bangla (earlier known as ORANGE TV)` [Non-News, Bengali]
+- `Prime 9 Plus` [News, English/Hindi]; maybe: `9 Plus News` (9PlusNews.in)
+- `1S News` [News, ]
+- `TOTAL TV` [News, Hindi]; maybe: `Total TV Haryana` (TotalTVHaryana.in)
+- `AAMAR CINEMA (EARLIER TRANSMEDIA GUJARAT)` [Non-News, Gujarati/Hindi/Marathi]
+- `TRANSMEDIA SOHAM` [Non-News, Gujarati/Hindi/Marathi]
+- `DABANGG` [Non-News, Hindi]
+- `DHAMAAL (earlier Manoranjan, Comedy Times)` [Non-News, Hindi]
+- `Maiboli (earlier DHAMAKAA /APNA TV)` [Non-News, Hindi]
+- `Tirupathi` [Non-News, Hindi]
+- `Swatantra` [News, English/Hindi]
+- `NIRMANA` [News, English/Gujarati/Hindi]
+- `VIKAAS TV` [News, English/Hindi/Gujarati]
+- `FM NEWS (EARLIER LIVING INDIA AYUR LIVING INDIA)` [News, English/Hindi]
+- `Movie Plus (Earlier Indian fashion TV)` [Non-News, Hindi/Bengali/Punjabi/Marathi/Bojpuri]
+- `RUDRAKSH` [Non-News, Hindi]
+- `VISHWAS` [Non-News, Hindi]
+- `Vistara News` [News, English/Hindi/Kannada]
+- `NEWS 22SCOPE` [News, Hindi] [override id 22ScopeNews.in not in playlist]
+- `India Superfast (earlier Lokshahi,TTC,JANADESH)` [News, English/Hindi]
+- `Swaraj Express (Earlier NEWS TIME 24X7, JANSANDESH PLUS, FAST NEWS)` [News, English/Hindi]; maybe: `Swaraj Express SMBC` (SwarajExpressSMBC.in)
+- `ACTION CINEMA` [Non-News, English/Hindi]
+- `Anmol TV` [Non-News, English]
+- `Zee Bangla Sonar` [Non-News, Bengali]; maybe: `Sonar Bangla` (SonarBangla.in), `Zee Bangla HD` (ZeeBangla.in)
+- `Zee Biskope (earlier Ganga Biskope, Zee Bhojpuri Cinema)` [Non-News, Hindi/Bojpuri]
+- `Zee Chitramandir (earlier Zee Zabardast)` [Non-News, Marathi]
+- `Zee Power` [Non-News, Hindi/Malayalam]
+- `Zee Power HD` [Non-News, Kannada]
+- `MYLORD` [News, Hindi/English]
+- `Bada Khabar` [News, ]
+
+## Extra channels
+
+- added `NationNews.in`
+- added `7XMusic.in`
+- added `9PlusNews.in`
+- added `AajKiKhabar.in`
+- added `AakaashAath.in`
+- added `AaryaaTV.in`
+- added `AasthaInternational.in`
+- added `AasthaPrime1.in`
+- added `AasthaTamil.in`
+- added `ABCNews.in`
+- added `AdhyatmTV.in`
+- added `AJNetNews.in`
+- added `AkhonKolkata.in`
+- added `AlrightTV.in`
+- added `AmritGurbani.in`
+- added `AnandWariTV.in`
+- added `AnandaBarta.in`
+- added `AnjaliTV.in`
+- added `ApnaPunjabTV.in`
+- added `ApnaPunjabTV.ca`
+- added `ArputharYesuTV.in`
+- added `Astroscience.in`
+- added `AwaazIndiaTV.in`
+- added `AyushNextCommunicationNetwork.in`
+- added `BanglaJago.in`
+- added `BhagyamTV.in`
+- added `BhaktiDhara.in`
+- added `BhaktiPlay.in`
+- added `BharatAtoZ.in`
+- added `BHIChannel.in`
+- added `BigTV24x7.in`
+- added `Bollygold.in`
+- added `BollywoodMasala.in`
+- added `BoogleBollywood.in`
+- added `BTTV.in`
+- added `C10.in`
+- added `CCNET.in`
+- added `CCTVKunnamkulam.in`
+- added `CCV.in`
+- added `ChannelDivya.in`
+- added `ChardiklaGurbaaniTV.in`
+- added `ChardiklaTimeTVNorthAmerica.in`
+- added `ChhayaChitramTelugu.in`
+- added `ChintpurniLive.in`
+- added `CineJomjomat.in`
+- added `CitiChannelOnline.in`
+- added `CityChannelHD.in`
+- added `CityVisionKannur.in`
+- added `CnewsBharat.in`
+- added `CTV.in`
+- added `D5ChannelPunjabi.in`
+- added `DailyPostTV.in`
+- added `DDArunPrabha.in`
+- added `DDAssam.in`
+- added `DDBangla.in`
+- added `DDBharati.in`
+- added `DDBihar.in`
+- added `DDChandana.in`
+- added `DDChhattisgarh.in`
+- added `DDGirnar.in`
+- added `DDGoa.in`
+- added `DDHaryana.in`
+- added `DDHimachalPradesh.in`
+- added `DDIndia.in`
+- added `DDJharkhand.in`
+- added `DDKashir.in`
+- added `DDKisan.in`
+- added `DDMadhyaPradesh.in`
+- added `DDMalayalam.in`
+- added `DDMizoram.in`
+- added `DDNational.in`
+- added `DDNews.in`
+- added `DDOdia.in`
+- added `DDRajasthan.in`
+- added `DDSahyadri.in`
+- added `DDSports.in`
+- added `DDTamil.in`
+- added `DDUrdu.in`
+- added `DDUttarPradesh.in`
+- added `DDUttarakhand.in`
+- added `DDYadagiri.in`
+- added `DesiChannel.in`
+- added `DharsanTV.in`
+- added `DhoolTV.in`
+- added `DishaTV.in`
+- added `DivyaBhajan.in`
+- added `DivyavaniTV.in`
+- added `DocuBayTV.in`
+- added `DrishyaTV.in`
+- added `DrisyaNewsPala.in`
+- added `DrisyaTV.in`
+- added `DukhnivaranPatialaLive.in`
+- added `EkamraBharatOdia.in`
+- added `EpicBharat.in`
+- added `EpicBhojpuri.in`
+- added `EpicCrimes.in`
+- added `EpicMusic.in`
+- added `ETVBeats.in`
+- added `ETVComedy.in`
+- added `ETVJosh.in`
+- added `ETVNews.in`
+- added `FriendsTV.in`
+- added `GemTV.in`
+- added `GlobalIndia.in`
+- added `GlobalPunjab.in`
+- added `GlobeTV.in`
+- added `GoldminesMovies.in`
+- added `GreenGoldTV.in`
+- added `GTCNews.in`
+- added `GTCPunjabi.in`
+- added `Gyandarshan.in`
+- added `HamdardTV.ca`
+- added `HareKrsnaMusic.in`
+- added `HareKrsnaPravachan.in`
+- added `HarvestUSA.in`
+- added `HeadlinesTripura.in`
+- added `HebronTV.in`
+- added `HighNews.in`
+- added `HindiHits.in`
+- added `HosannaTV.in`
+- added `HSTV.in`
+- added `IN24News.in`
+- added `IndiaNewsGujarati.in`
+- added `IndiaTVAapKiAdalat.in`
+- added `IndywoodTV.in`
+- added `JoyTV.in`
+- added `JTBSClassic.in`
+- added `K7KeralamChannel.in`
+- added `Kabaddi24x7.in`
+- added `Kadak.in`
+- added `KairaliArabia.in`
+- added `KannurVision.in`
+- added `KarnatakaNewsBeat.in`
+- added `KasargodVision.in`
+- added `KBCNews.in`
+- added `KBPTimes.in`
+- added `KCNKasargod.in`
+- added `KeralaTodayTV.in`
+- added `KiteVicters.in`
+- added `KnockBhakti.in`
+- added `KTVBangla.in`
+- added `LakshyaTV.in`
+- added `LifeTV.in`
+- added `LokmatBharat.in`
+- added `MahaPunjabi.in`
+- added `MahimaiTV.in`
+- added `MahotsavTV.in`
+- added `MahuaKhabar.in`
+- added `MahuaPlay.in`
+- added `MalabarChannelLive.in`
+- added `MalabarPlus.in`
+- added `MalappuramCableVision.in`
+- added `MangalmayTV.in`
+- added `MangoMobileTV.in`
+- added `ME24Tamil.in`
+- added `MediaTodayNewsHD.in`
+- added `MediaVisionLiveTV.in`
+- added `Media9.in`
+- added `MediavisionTV.in`
+- added `MediBizTV.in`
+- added `MeiAlaiTV.in`
+- added `MetroTV.in`
+- added `Mh1Music.in`
+- added `Mh1Prime.in`
+- added `MHOne.in`
+- added `MarutamTV.in`
+- added `MoviePunjab.in`
+- added `NVision.in`
+- added `NamdhariTV.in`
+- added `NammaBangalore.in`
+- added `NanaksarLive.in`
+- added `Nattuvartha.in`
+- added `NaxatraNewsHindi.in`
+- added `NEBharat24.in`
+- added `NetworkPayyanur.in`
+- added `NewVisionHD.in`
+- added `News21.in`
+- added `NewsLeader.in`
+- added `NewsMarathi24x7.in`
+- added `NewsNation81.in`
+- added `NewsOnly.in`
+- added `NewsTVIndia.in`
+- added `NewStar.in`
+- added `NHBollyFlix.in`
+- added `NHBollyRaga.in`
+- added `NHTamilGold.in`
+- added `NijamTV.in`
+- added `NKTV24x7.in`
+- added `NMMediaChannelHD.in`
+- added `NSC9News.in`
+- added `NTCTV.in`
+- added `OliTV.in`
+- added `OmShanti.in`
+- added `OnePaschima.in`
+- added `OnlyBharat.in`
+- added `PadharoSA.in`
+- added `Pankh.in`
+- added `ParvasiTV.in`
+- added `PasandTV.in`
+- added `PeriyarVision.in`
+- added `PickleballNow.in`
+- added `PitaaraComedy.in`
+- added `PocketFilms.in`
+- added `PowranMedia.in`
+- added `PrathamNews.in`
+- added `PravasiChannel.in`
+- added `PrimeNews.in`
+- added `PrudentMedia.in`
+- added `PulariTV.in`
+- added `Pulse24.in`
+- added `PunjabPlus.in`
+- added `PunjabiMusicHD.in`
+- added `PunjabiShorts.in`
+- added `PunjabiTV.in`
+- added `RaatdinBangla.in`
+- added `Ragni.in`
+- added `RDXGoa.in`
+- added `RealNewsKerala.in`
+- added `RepublicBusiness.in`
+- added `RozanaSpokesman.in`
+- added `RTIndia.in`
+- added `Saang.in`
+- added `SADATV.in`
+- added `Sadhna.in`
+- added `SadvidyaTV.in`
+- added `SalvationTV.in`
+- added `SanaPlus.in`
+- added `SanaTV.in`
+- added `SanjhaTV.in`
+- added `SansadTV1.in`
+- added `SansadTV2.in`
+- added `SanskarUK.in`
+- added `SanskarUSA.in`
+- added `ShemarooFilmiGaane.in`
+- added `ShemarooJosh.in`
+- added `ShreeHazurSahibji.in`
+- added `ShriShyamTV.in`
+- added `SindhTV.in`
+- added `SivanTempleTV.in`
+- added `SohamTV.in`
+- added `SonarBangla.in`
+- added `SoneriCinema.in`
+- added `SongdewTV.in`
+- added `SouthStation.in`
+- added `SouthVision.in`
+- added `SristiTV.in`
+- added `SRKTV.in`
+- added `SteelbirdMusic.in`
+- added `SubinTV.in`
+- added `SuriyaTV.in`
+- added `SuriyanTV.in`
+- added `SuvarnaNews.in`
+- added `Swantham.in`
+- added `SwastikStories.in`
+- added `TaraTV.in`
+- added `TeluguOne.in`
+- added `ThalaaTV.in`
+- added `Thanima.in`
+- added `TheBonus.in`
+- added `TheJungleBook.in`
+- added `TheMovieClub.in`
+- added `TheUnmute.in`
+- added `TheVoiceTV.in`
+- added `ThendralTV.in`
+- added `TOIGlobal.in`
+- added `TollyTV.in`
+- added `TopNewsMarathi.in`
+- added `TotalBhakti.in`
+- added `TotalTVHaryana.in`
+- added `TVPunjab.ca`
+- added `TV13Gujarati.in`
+- added `TV30India.in`
+- added `TV7Bharat.in`
+- added `TV7National.in`
+- added `UBangla.in`
+- added `UltimateTV.in`
+- added `UPNOW.in`
+- added `UTVHD24x7.in`
+- added `UTVPalakkad.in`
+- added `ValamTV.in`
+- added `ValamTVDayro.in`
+- added `VandeBharatNews.in`
+- added `VBCNews.in`
+- added `VCV.in`
+- added `VelichamTV.in`
+- added `ViiMEDIA.in`
+- added `Vision.in`
+- added `VisionBeats.in`
+- added `VyasChannel.in`
+- added `WahPunjabi.in`
+- added `WayanadVision.in`
+- added `WayanadVisionMovies.in`
+- added `WayanadVisionPlus.in`
+- added `YRFMusic.in`
+- added `YuppTVVeda.in`
+- added `ZainabiaChannel.in`
+- added `ZBBhakti.in`
+- added `ZBCartoon.in`
+- added `ZBCinema.in`
+- added `ZBMusic.in`
+- added `ZeeAction.in`
+- added `ZeeCineClassic.in`
+- added `ZeeComedyNation.in`
+- added `ZeeDilSe.in`
+- added `ZeeHorrorNights.in`
+- added `ZeeSouthFlix.in`
+- added `ZillarBartaNews.in`
+- added `Zingabad.in`
+- added `ZodiakTV.in`
